@@ -1,0 +1,10 @@
+{
+  "name": "CycleDesk",
+  "description": "Professional bicycle workshop management and service tracking application.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
